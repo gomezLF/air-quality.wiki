@@ -1,5 +1,3 @@
-# Segunda entrega
-
 La segunda entrega de: requeriminetos funcionales, diagrama de clases del modelo del mundo, listado de responsabilidades de cada integrante, modelo git del proyecto, 5 reportes (1 mockup por cada uno de estos) indicando variables y configuración de cada reporte, descripción del algoritmo a utilizar, vídeo explicando los elementos de la entrega. Por último, este documento (README.md) organizando las entregas.
 
 ## 1.Requeriminetos funcionales
