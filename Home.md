@@ -25,4 +25,17 @@ El siguiente proyecto toma el data set *DATOS DE CALIDAD DEL AIRE EN COLOMBIA 20
 2.7. Vídeo
 
 ### 3. Tercera entrega
-4. Entrega final
+
+3.1. Refinamiento y diagrama de secuencia
+
+3.2. Reportes
+
+3.3. Vídeo
+
+### 4. Entrega final
+
+4.1. Refinamiento de entregas anteriores
+
+4.2. Proyecto
+
+4.3. Vídeo
