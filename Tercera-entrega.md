@@ -1,4 +1,4 @@
-Esta entrega consiste en el refinamiento de las entregas anteriores, diagrama de secuencia de las 3 operaciones básicas de la aplicación, implementación de reportes y el vídeo explicativo
+Esta entrega consiste en el refinamiento de las entregas anteriores, diagrama de secuencia de las 3 operaciones básicas de la aplicación, implementación de reportes y el vídeo explicativo.
 
 #### 1. Refinamiento y diagrama de secuencia
 
