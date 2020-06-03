@@ -2,12 +2,13 @@ El siguiente proyecto toma el data set *DATOS DE CALIDAD DEL AIRE EN COLOMBIA 20
 
 ## Índice
 
-1. Primera entrega
+### 1. Primera entrega
 
 1.1. Método de la ingeniería
+
 1.2. Vídeo
 
-2. Segunda entrega
+### 2. Segunda entrega
 
 2.1. Requerimientos funcionales
 
@@ -23,5 +24,5 @@ El siguiente proyecto toma el data set *DATOS DE CALIDAD DEL AIRE EN COLOMBIA 20
 
 2.7. Vídeo
 
-3. Tercera entrega
+### 3. Tercera entrega
 4. Entrega final
